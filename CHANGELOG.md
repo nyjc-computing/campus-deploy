@@ -1,4 +1,9 @@
 # Changelog
+
+## 0.2.1 — 2026-12-01
+
+Dependency cascade: pins campus-common v0.5.2 (campus-common#13 release
+train). No deploy glue changes.
 ## 0.2.0 — 2026-11-19
 
 **BREAKING (environmental):** create_app's auth/api tracing setup imports
